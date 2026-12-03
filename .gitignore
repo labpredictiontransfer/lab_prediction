@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Private data and generated artifacts
+data/
+results/
+work/
+logs/
+checkpoints/
+private_splits/
+*.pt
+*.pth
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
