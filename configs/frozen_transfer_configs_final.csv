@@ -1,0 +1,49 @@
+task_category,kidney_failure,target,source,num_large_samples,rnn_hidden_dim,rnn_num_layers,fcn_hidden_dim,lr,pretrain_epoch,finetune_epoch,configuration_basis
+classification-abnorm,True,BNP,calcium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,True,BNP,sodium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,True,BNP,BUN,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,True,BNP,potassium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,True,troponin - T,calcium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,True,troponin - T,sodium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,True,troponin - T,BUN,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,True,troponin - T,potassium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,False,BNP,calcium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,False,BNP,sodium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,False,BNP,BUN,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,False,BNP,potassium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,False,troponin - T,calcium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,False,troponin - T,sodium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,False,troponin - T,BUN,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-abnorm,False,troponin - T,potassium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,True,BNP,calcium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,True,BNP,sodium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,True,BNP,BUN,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,True,BNP,potassium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,True,troponin - T,calcium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,True,troponin - T,sodium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,True,troponin - T,BUN,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,True,troponin - T,potassium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,False,BNP,calcium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,False,BNP,sodium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,False,BNP,BUN,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,False,BNP,potassium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,False,troponin - T,calcium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,False,troponin - T,sodium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,False,troponin - T,BUN,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+classification-increase,False,troponin - T,potassium,15000,64,2,64,0.0001,64,64,pre-specified_original_grid_representative
+regression,True,BNP,calcium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,True,BNP,sodium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,True,BNP,BUN,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,True,BNP,potassium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,True,troponin - T,calcium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,True,troponin - T,sodium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,True,troponin - T,BUN,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,True,troponin - T,potassium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,False,BNP,calcium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,False,BNP,sodium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,False,BNP,BUN,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,False,BNP,potassium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,False,troponin - T,calcium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,False,troponin - T,sodium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,False,troponin - T,BUN,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative
+regression,False,troponin - T,potassium,15000,64,2,64,0.0001,64,128,pre-specified_original_grid_representative

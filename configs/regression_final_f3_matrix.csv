@@ -1,0 +1,81 @@
+matrix_index,outer_fold,task_category,kidney_failure,target,source,num_large_samples,rnn_hidden_dim,rnn_num_layers,fcn_hidden_dim,lr,pretrain_epoch,finetune_epoch,seed
+0,0,regression,False,BNP,BUN,5000,128,2,64,0.0003,16,32,75000
+1,0,regression,False,BNP,calcium,5000,128,2,64,0.0003,16,32,75000
+2,0,regression,False,BNP,potassium,5000,128,2,64,0.0003,16,32,75000
+3,0,regression,False,BNP,sodium,5000,128,2,64,0.0003,16,32,75000
+4,0,regression,False,troponin - T,BUN,5000,128,2,64,0.0001,32,64,75001
+5,0,regression,False,troponin - T,calcium,5000,128,2,64,0.0001,32,64,75001
+6,0,regression,False,troponin - T,potassium,5000,128,2,64,0.0001,32,64,75001
+7,0,regression,False,troponin - T,sodium,5000,128,2,64,0.0001,32,64,75001
+8,0,regression,True,BNP,BUN,5000,64,4,64,0.0003,16,32,75002
+9,0,regression,True,BNP,calcium,5000,64,4,64,0.0003,16,32,75002
+10,0,regression,True,BNP,potassium,5000,64,4,64,0.0003,16,32,75002
+11,0,regression,True,BNP,sodium,5000,64,4,64,0.0003,16,32,75002
+12,0,regression,True,troponin - T,BUN,5000,128,2,64,0.0001,16,32,75003
+13,0,regression,True,troponin - T,calcium,5000,128,2,64,0.0001,16,32,75003
+14,0,regression,True,troponin - T,potassium,5000,128,2,64,0.0001,16,32,75003
+15,0,regression,True,troponin - T,sodium,5000,128,2,64,0.0001,16,32,75003
+16,1,regression,False,BNP,BUN,5000,64,2,64,0.0001,32,64,75010
+17,1,regression,False,BNP,calcium,5000,64,2,64,0.0001,32,64,75010
+18,1,regression,False,BNP,potassium,5000,64,2,64,0.0001,32,64,75010
+19,1,regression,False,BNP,sodium,5000,64,2,64,0.0001,32,64,75010
+20,1,regression,False,troponin - T,BUN,5000,256,2,64,3e-05,32,64,75011
+21,1,regression,False,troponin - T,calcium,5000,256,2,64,3e-05,32,64,75011
+22,1,regression,False,troponin - T,potassium,5000,256,2,64,3e-05,32,64,75011
+23,1,regression,False,troponin - T,sodium,5000,256,2,64,3e-05,32,64,75011
+24,1,regression,True,BNP,BUN,5000,128,4,64,0.0001,32,64,75012
+25,1,regression,True,BNP,calcium,5000,128,4,64,0.0001,32,64,75012
+26,1,regression,True,BNP,potassium,5000,128,4,64,0.0001,32,64,75012
+27,1,regression,True,BNP,sodium,5000,128,4,64,0.0001,32,64,75012
+28,1,regression,True,troponin - T,BUN,5000,64,2,64,0.001,16,32,75013
+29,1,regression,True,troponin - T,calcium,5000,64,2,64,0.001,16,32,75013
+30,1,regression,True,troponin - T,potassium,5000,64,2,64,0.001,16,32,75013
+31,1,regression,True,troponin - T,sodium,5000,64,2,64,0.001,16,32,75013
+32,2,regression,False,BNP,BUN,5000,128,4,64,0.0001,32,64,75020
+33,2,regression,False,BNP,calcium,5000,128,4,64,0.0001,32,64,75020
+34,2,regression,False,BNP,potassium,5000,128,4,64,0.0001,32,64,75020
+35,2,regression,False,BNP,sodium,5000,128,4,64,0.0001,32,64,75020
+36,2,regression,False,troponin - T,BUN,5000,128,4,64,0.0003,16,32,75021
+37,2,regression,False,troponin - T,calcium,5000,128,4,64,0.0003,16,32,75021
+38,2,regression,False,troponin - T,potassium,5000,128,4,64,0.0003,16,32,75021
+39,2,regression,False,troponin - T,sodium,5000,128,4,64,0.0003,16,32,75021
+40,2,regression,True,BNP,BUN,5000,128,2,64,0.0001,32,64,75022
+41,2,regression,True,BNP,calcium,5000,128,2,64,0.0001,32,64,75022
+42,2,regression,True,BNP,potassium,5000,128,2,64,0.0001,32,64,75022
+43,2,regression,True,BNP,sodium,5000,128,2,64,0.0001,32,64,75022
+44,2,regression,True,troponin - T,BUN,5000,256,2,64,0.0003,16,32,75023
+45,2,regression,True,troponin - T,calcium,5000,256,2,64,0.0003,16,32,75023
+46,2,regression,True,troponin - T,potassium,5000,256,2,64,0.0003,16,32,75023
+47,2,regression,True,troponin - T,sodium,5000,256,2,64,0.0003,16,32,75023
+48,3,regression,False,BNP,BUN,5000,128,2,64,0.0003,16,32,75030
+49,3,regression,False,BNP,calcium,5000,128,2,64,0.0003,16,32,75030
+50,3,regression,False,BNP,potassium,5000,128,2,64,0.0003,16,32,75030
+51,3,regression,False,BNP,sodium,5000,128,2,64,0.0003,16,32,75030
+52,3,regression,False,troponin - T,BUN,5000,64,2,64,0.0003,16,32,75031
+53,3,regression,False,troponin - T,calcium,5000,64,2,64,0.0003,16,32,75031
+54,3,regression,False,troponin - T,potassium,5000,64,2,64,0.0003,16,32,75031
+55,3,regression,False,troponin - T,sodium,5000,64,2,64,0.0003,16,32,75031
+56,3,regression,True,BNP,BUN,5000,64,4,64,0.0003,16,32,75032
+57,3,regression,True,BNP,calcium,5000,64,4,64,0.0003,16,32,75032
+58,3,regression,True,BNP,potassium,5000,64,4,64,0.0003,16,32,75032
+59,3,regression,True,BNP,sodium,5000,64,4,64,0.0003,16,32,75032
+60,3,regression,True,troponin - T,BUN,5000,256,2,64,3e-05,16,32,75033
+61,3,regression,True,troponin - T,calcium,5000,256,2,64,3e-05,16,32,75033
+62,3,regression,True,troponin - T,potassium,5000,256,2,64,3e-05,16,32,75033
+63,3,regression,True,troponin - T,sodium,5000,256,2,64,3e-05,16,32,75033
+64,4,regression,False,BNP,BUN,5000,64,2,64,0.0001,32,64,75040
+65,4,regression,False,BNP,calcium,5000,64,2,64,0.0001,32,64,75040
+66,4,regression,False,BNP,potassium,5000,64,2,64,0.0001,32,64,75040
+67,4,regression,False,BNP,sodium,5000,64,2,64,0.0001,32,64,75040
+68,4,regression,False,troponin - T,BUN,5000,128,2,64,0.0001,32,64,75041
+69,4,regression,False,troponin - T,calcium,5000,128,2,64,0.0001,32,64,75041
+70,4,regression,False,troponin - T,potassium,5000,128,2,64,0.0001,32,64,75041
+71,4,regression,False,troponin - T,sodium,5000,128,2,64,0.0001,32,64,75041
+72,4,regression,True,BNP,BUN,5000,32,2,64,0.0001,16,32,75042
+73,4,regression,True,BNP,calcium,5000,32,2,64,0.0001,16,32,75042
+74,4,regression,True,BNP,potassium,5000,32,2,64,0.0001,16,32,75042
+75,4,regression,True,BNP,sodium,5000,32,2,64,0.0001,16,32,75042
+76,4,regression,True,troponin - T,BUN,5000,256,4,64,0.0001,32,64,75043
+77,4,regression,True,troponin - T,calcium,5000,256,4,64,0.0001,32,64,75043
+78,4,regression,True,troponin - T,potassium,5000,256,4,64,0.0001,32,64,75043
+79,4,regression,True,troponin - T,sodium,5000,256,4,64,0.0001,32,64,75043
